@@ -2,7 +2,7 @@
 	"name": "Build a RAG app with SDKs using C#",
 	"image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0-bookworm",
 	"features": {
-		"ghcr.io/devcontainers/features/node:1": {
+		"ghcr.io/devcontainers/features/node:2": {
 			"nodeGypDependencies": true,
 			"version": "lts",
 			"nvmVersion": "latest"
